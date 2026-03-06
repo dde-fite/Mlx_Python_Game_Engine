@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlxgame"
+version = "0.1.1"
+description = "Where MiniLibX meets imagination."
+readme = "README.md"
+authors = [{ name="Nora de Fitero Teijeira", email="nora@defitero.com"}]
+license = { file = "LICENSE" }
+keywords = [
+  "minilibx",
+  "mlx",
+  "42",
+  "42madrid",
+  "game-engine",
+  "graphics-engine",
+  "scene-graph",
+  "ecs"
+]
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python==4.13.0.92",
+    "typing_extensions==4.15.0",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Topic :: Games/Entertainment",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Software Development :: Libraries",
+  "Topic :: Education",
+  "Operating System :: POSIX",
+  "Operating System :: Unix",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3 :: Only",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/dde-fite/Mlx_Python_Engine"
+"Bug Reports" = "https://github.com/dde-fite/Mlx_Python_Engine/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
